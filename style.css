@@ -1,0 +1,21 @@
+:root{--brand:#14967A;--ink:#1c1c1e;--sub:#6b6b70;--bg:#f2f2f7;--card:#fff;--line:#e5e5ea;--soft:#e6f4f0}
+@media (prefers-color-scheme:dark){:root{--ink:#f2f2f7;--sub:#a1a1a8;--bg:#000;--card:#1c1c1e;--line:#2c2c2e;--soft:#0f2e27}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);word-break:keep-all}
+a{color:var(--brand)}main{max-width:880px;margin:0 auto;padding:0 20px 60px}
+header.hero{background:linear-gradient(160deg,#1aaa8c,#0c705e);color:#fff;text-align:center;padding:56px 20px 48px}
+header.hero img{width:104px;height:104px;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+header.hero h1{margin:16px 0 6px;font-size:40px}header.hero p{margin:0;opacity:.92;font-size:19px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 6px}
+nav.toc a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:15px}
+section{background:var(--card);border-radius:22px;padding:28px;margin:22px 0;display:grid;grid-template-columns:1fr 260px;gap:28px;align-items:start}
+section.wide{display:block}section h2{margin:0 0 6px;font-size:26px}section .lead{color:var(--sub);margin:0 0 14px}
+section ul{padding:0;margin:0;list-style:none}section li{padding:8px 0 8px 34px;position:relative}
+section li::before{content:attr(data-i);position:absolute;left:0;top:7px;width:24px;text-align:center}
+section img.shot{width:100%;border-radius:28px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.flow{display:flex;flex-direction:column;gap:6px;margin:14px 0;background:var(--soft);border-radius:16px;padding:16px}
+.flow .box{background:var(--card);border-radius:12px;padding:10px 14px}.flow .box b{display:block}.flow .box small{color:var(--sub)}
+.flow .arrow{color:var(--sub);font-size:14px;padding-left:14px}
+.note{background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:14px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+footer{text-align:center;color:var(--sub);font-size:14px;padding:20px}
+@media (max-width:680px){section{grid-template-columns:1fr;padding:22px}section img.shot{max-width:300px;display:block;margin:0 auto}header.hero h1{font-size:34px}}
