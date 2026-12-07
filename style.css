@@ -15,6 +15,7 @@ section img.shot{width:100%;border-radius:28px;border:1px solid var(--line);box-
 .flow{display:flex;flex-direction:column;gap:6px;margin:14px 0;background:var(--soft);border-radius:16px;padding:16px}
 .flow .box{background:var(--card);border-radius:12px;padding:10px 14px}.flow .box b{display:block}.flow .box small{color:var(--sub)}
 .flow .arrow{color:var(--sub);font-size:14px;padding-left:14px}
+.watch{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:18px}.watch img{width:170px;border-radius:34px;border:4px solid #55555a}
 .note{background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:14px}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 footer{text-align:center;color:var(--sub);font-size:14px;padding:20px}
